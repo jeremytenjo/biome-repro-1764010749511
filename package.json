@@ -11,5 +11,8 @@
 	},
 	"devDependencies": {
 		"@biomejs/biome": "2.3.7"
+	},
+	"dependencies": {
+		"@useweb/ui": "21.63.1"
 	}
 }
